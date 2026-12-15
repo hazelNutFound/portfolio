@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hazel Zhang | Finding a suitable washroom at UTSG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="case">
+
+  <!-- Sidebar: main.js makes the current section black -->
+  <nav class="sidebar">
+    <a href="work.html">← Back</a>
+    <div class="gap"></div>
+    <a href="#overview">Overview</a>
+    <a href="#research">Research</a>
+    <a href="#analysis">Analysis</a>
+    <a href="#ideation">Ideation</a>
+    <a href="#prototypes">Prototypes</a>
+    <a href="#next-steps">Next steps</a>
+    <a href="#learned">What I learned</a>
+    <div class="gap"></div>
+    <a href="index.html">About me</a>
+  </nav>
+
+  <main class="content">
+
+    <!-- ===== OVERVIEW ===== -->
+    <section id="overview">
+      <h1>Finding a suitable washroom at UTSG</h1>
+      <p class="intro">An INF352 team project. We designed a mobile app that helps UTSG students find a washroom that is close, clean and working.</p>
+
+      <div class="meta">
+        <div><span class="label">Course</span><span>INF352, Fall 2026</span></div>
+        <div><span class="label">Team</span><span>4 students</span></div>
+        <div><span class="label">Platform</span><span>Mobile app</span></div>
+        <div><span class="label">Sector</span><span>Campus facilities</span></div>
+        <div><span class="label">Tools</span><span>Figma, FigJam, MS Forms, Excel</span></div>
+        <div><span class="label">Methods</span><span>Survey, interviews, think aloud testing</span></div>
+        <div><span class="label">Skills</span><span>Research analysis, prototyping, usability testing</span></div>
+      </div>
+
+      <figure><img src="images/hero.jpg" alt="Mid fidelity screens of the washroom app"></figure>
+
+      <span class="label">The problem</span>
+      <h2>How can students find a usable washroom in a 10 minute break?</h2>
+      <p>UTSG is big, and most students only know the washrooms near their classes. Anywhere else, they follow signs or walk around. Even when they find one, it may be <strong>busy, dirty or out of soap</strong>.</p>
+      <p>Our app shows nearby washrooms and their condition before students go, gives directions inside the building, and lets them report problems in a few taps.</p>
+      <p>In the end we had a <strong>clickable prototype with 6 screens</strong>, tested with 6 students.</p>
+
+      <h3>My role</h3>
+      <p>This was a team project with Stella Wu, Yasmin Al&#8209;salfiti and Samiha Rahman. Our assumed client was a course project on finding a washroom at UTSG, for UTSG students.</p>
+      <p>What I did</p>
+      <ul>
+        <li>Analyzed the survey results</li>
+        <li>Built the affinity diagrams</li>
+        <li>Created the persona, empathy map and current journey</li>
+        <li>Wrote the five need statements</li>
+        <li>Designed the paper prototype and ran its test</li>
+        <li>Designed the clickable prototype and ran its usability test</li>
+      </ul>
+
+      <h3>Design process</h3>
+      <div class="phases">
+        <a class="phase" href="#research">
+          <span class="num">01</span><strong>Research</strong>
+          <p>A survey and 17 interviews</p>
+          <span class="go">↓</span>
+        </a>
+        <span class="arrow">→</span>
+        <a class="phase" href="#analysis">
+          <span class="num">02</span><strong>Analysis</strong>
+          <p>Themes, a persona and 5 needs</p>
+          <span class="go">↓</span>
+        </a>
+        <span class="arrow">→</span>
+        <a class="phase" href="#ideation">
+          <span class="num">03</span><strong>Ideation</strong>
+          <p>13 ideas, then one app</p>
+          <span class="go">↓</span>
+        </a>
+        <span class="arrow">→</span>
+        <a class="phase" href="#prototypes">
+          <span class="num">04</span><strong>Prototype &amp; test</strong>
+          <p>Paper, then clickable</p>
+          <span class="go">↓</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== RESEARCH ===== -->
+    <section id="research" class="reveal">
+      <span class="label">Research</span>
+      <h2>How do students find a washroom right now?</h2>
+      <p>We started with 6 sources, like U of T's washroom map, and picked 7 topics to ask about.</p>
+      <p>Based on these topics, we ran an <strong>online survey</strong> and <strong>short interviews</strong> on campus. Most students didn't use any tool. They followed signs or walked around.</p>
+      <figure>
+        <img src="images/chart.png" alt="How students found a washroom on their last visit">
+        <figcaption>How students found a washroom on their last visit · Click to enlarge</figcaption>
+      </figure>
+      <div class="cards">
+        <div class="card outline"><div class="big">63%</div><span>said something was missing on their last visit</span></div>
+        <div class="card outline"><div class="big">60%</div><span>put off going at least once in the past month</span></div>
+      </div>
+      <p>So finding a washroom was only half the problem. The other half was <strong>finding one that works</strong>.</p>
+    </section>
+
+    <!-- ===== ANALYSIS ===== -->
+    <section id="analysis" class="reveal">
+      <span class="label">Analysis</span>
+      <h2>What do students care about when they choose a washroom?</h2>
+      <p>But what makes a washroom "work"? I put each open answer on a sticky note and grouped similar ones into an <strong>affinity diagram</strong>. Out of 8 themes, three came up the most.</p>
+      <ul>
+        <li>Students go to the <strong>closest</strong> washroom, but some walk farther for a <strong>cleaner</strong> one.</li>
+        <li>Many <strong>get there and leave</strong>, because it's dirty, the lock is broken, or there's no soap.</li>
+        <li>Almost <strong>nobody reports problems</strong>. They don't know who to tell.</li>
+      </ul>
+      <figure>
+        <img src="images/affinity-top-theme.jpg" data-full="images/affinity.jpg" alt="Affinity diagram, all 8 themes">
+        <figcaption>The top theme, proximity and urgency · Click to see all 8 themes</figcaption>
+      </figure>
+
+      <h3>Who are we designing for?</h3>
+      <p>Based on these themes, I made our <strong>persona</strong> (a realistic example user), Eddie. He is a third year engineering student with classes across campus and only <strong>10 minutes</strong> between them.</p>
+      <figure>
+        <img src="images/persona.jpg" alt="Persona of Eddie Chen">
+        <figcaption>Persona of Eddie Chen · Click to enlarge</figcaption>
+      </figure>
+      <p>His <strong>empathy map</strong> (what he says, thinks, does and feels) and his <strong>current journey</strong> (not shown) show where his time goes. He looks for signs, waits in line, and changes floors when a stall is broken.</p>
+      <figure>
+        <img src="images/empathy.jpg" alt="Empathy map">
+        <figcaption>Empathy map · Click to enlarge</figcaption>
+      </figure>
+
+      <h3>What does Eddie need?</h3>
+      <p>Each pain point became a need. Eddie needs to</p>
+      <ul>
+        <li>find the closest washroom, even in a building he doesn't know</li>
+        <li>know if it's busy before he goes</li>
+        <li>count on soap and toilet paper at busy times</li>
+        <li>know if a stall is free and the lock works</li>
+        <li>report a problem in seconds and see that it gets fixed</li>
+      </ul>
+    </section>
+
+    <!-- ===== IDEATION ===== -->
+    <section id="ideation" class="reveal">
+      <span class="label">Ideation</span>
+      <h2>Which idea could meet all five needs?</h2>
+      <p>Our team came up with 13 ideas for these needs, from apps to more signs and staff. We placed each one on a <strong>prioritization grid</strong>, which compares how much it helps with how hard it is to build.</p>
+      <figure>
+        <img src="images/prioritization-grid.jpg" alt="Prioritization grid">
+        <figcaption>Prioritization grid · Click to enlarge</figcaption>
+      </figure>
+      <p>Based on the grid, we picked a <strong>washroom info app</strong>. It was the only idea high on both, and it covers all five needs.</p>
+
+      <h3>What would Eddie's break look like with the app?</h3>
+      <p>Next, we wrote Eddie's <strong>future journey</strong> with the app. He leaves Bahen with 10 minutes before his lab, checks the app, picks a less busy washroom, and still gets to class on time.</p>
+      <figure>
+        <img src="images/to-be-scenario.jpg" alt="Eddie's future journey with the app">
+        <figcaption>Eddie's future journey · Click to enlarge</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== PROTOTYPES ===== -->
+    <section id="prototypes" class="reveal">
+      <span class="label">Low fidelity prototype</span>
+      <h2>Can students follow the flow on paper?</h2>
+      <p>That journey became 6 paper screens, from finding a washroom to reporting a problem. Three students tried them using <strong>think aloud</strong> (saying their thoughts out loud). They got stuck on three things.</p>
+      <ul>
+        <li>"Nearest washrooms" <strong>wasn't sorted by distance</strong>.</li>
+        <li>The map showed <strong>Floor 2</strong> while they were still in the lobby on Floor 1.</li>
+        <li>The report options were <strong>vague</strong>, and they could pick only one.</li>
+      </ul>
+      <figure>
+        <img src="images/paper-prototype.jpg" alt="3 of the 6 paper screens">
+        <figcaption>3 of 6 paper screens · Click to enlarge</figcaption>
+      </figure>
+      <a class="text-link" target="_blank" href="https://www.figma.com/board/d7ik0wBZ6coHMwCJOmKZIG/Final-Project-Prototypes?node-id=0-1&amp;t=UCY3bHNp1tDrbqN8-1">See all 6 paper screens ↗</a>
+
+      <span class="label" style="display:block;margin-top:72px">Mid fidelity prototype</span>
+      <h2>Did the changes work in a clickable version?</h2>
+      <p>Based on the paper test, I made a clickable <strong>mid fidelity</strong> prototype (grey screens with the real layout) in Figma and fixed each problem.</p>
+      <ul>
+        <li>"Nearest" became <strong>"Best match"</strong>, with walking time, crowding and supplies on every card.</li>
+        <li>I added <strong>Floor 1 and Floor 2 tabs</strong>, and the current step is highlighted.</li>
+        <li>"Updated 15 min ago by students" tells people where the info comes from.</li>
+        <li>The <strong>report options match the supplies</strong>, and there is a "View my reports" page.</li>
+      </ul>
+      <figure>
+        <img src="images/midfi-prototype.jpg" alt="3 of the 6 mid fidelity screens">
+        <figcaption>3 of 6 mid fidelity screens · Click to enlarge</figcaption>
+      </figure>
+      <a class="text-link" target="_blank" href="https://www.figma.com/proto/TZ4HjuKyR9QmsEhwbfTXvk/Clickable-Mid-fidelity?node-id=7-2&amp;p=f&amp;t=077S9BuKmWK0Pn70-0&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=6%3A2&amp;starting-point-node-id=7%3A2">Try the clickable prototype ↗</a>
+
+      <p style="margin-top:40px">Three new students tested it with <strong>think aloud</strong>, then a short <strong>interview after the test</strong> about how satisfied they were. Their task was to find, check and report on a washroom near Bahen. They liked that the app found their location. They finished the main tasks, but still got confused by</p>
+      <ul>
+        <li>walking times that <strong>didn't match the map</strong></li>
+        <li>steps <strong>checked off before they moved</strong>, and floor tabs that did nothing</li>
+        <li>a grey Submit button with <strong>no reason</strong>, and "View my reports" not opening</li>
+      </ul>
+    </section>
+
+    <!-- ===== NEXT STEPS ===== -->
+    <section id="next-steps" class="reveal">
+      <span class="label">Next steps</span>
+      <h2>What would we fix next?</h2>
+      <p>Based on the second test, we would</p>
+      <ul>
+        <li>explain how "Best match" is ranked</li>
+        <li>make the directions follow where the user really is</li>
+        <li>let users report more than one problem and check its status</li>
+        <li>test with students who need accessible or single stall washrooms</li>
+      </ul>
+    </section>
+
+    <!-- ===== WHAT I LEARNED ===== -->
+    <section id="learned" class="reveal">
+      <span class="label">What I learned</span>
+      <h2>What would I do differently next time?</h2>
+
+      <h3>Use the same words on every screen</h3>
+      <p>One screen said "Less busy" and the next said "Not busy", which confused users. Now I keep a list of labels and check every screen against it before testing.</p>
+
+      <h3>Make every button work before testing</h3>
+      <p>Buttons that did nothing got users stuck. Now I click through every screen myself before a test. If something looks clickable, it works, or I take it out.</p>
+
+      <h3>Look past the average</h3>
+      <p>Accessibility had a low average rating in our survey, but it was the top concern for the students who need it. Next time I would recruit some of these students on purpose.</p>
+    </section>
+
+    <div class="footer"><a href="#overview" class="text-link">Back to top ↑</a></div>
+  </main>
+</div>
+
+<!-- Lightbox: filled in by main.js when you click an image -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" aria-label="Close">×</button>
+  <div class="lb-stage"><img src="" alt=""></div>
+  <div class="lb-bar">
+    <button class="lb-out" aria-label="Zoom out">−</button>
+    <span class="lb-size">Fit</span>
+    <button class="lb-in" aria-label="Zoom in">+</button>
+    <span class="lb-hint">Click the image to zoom in · drag to move · Esc to close</span>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
