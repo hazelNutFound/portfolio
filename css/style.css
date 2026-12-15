@@ -1,0 +1,264 @@
+/* =========================================
+   Hazel Zhang Portfolio - style.css
+   Simple, quiet style: off-white background,
+   black and gray text, one sans-serif font.
+   ========================================= */
+
+/* ---------- Colors and sizes used everywhere ---------- */
+:root {
+  --bg: #fcfcfc;
+  --ink: #0d0d0d;      /* main text, headings */
+  --body: #6b6666;     /* paragraph text */
+  --label: #8c8787;    /* small gray labels */
+  --chip: #eeeeed;     /* gray tag background */
+  --line: #e2e1df;     /* thin borders */
+  --content: 830px;    /* width of the main text column */
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Inter", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+
+/* ---------- Top navigation (About + Work pages) ---------- */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 40px;
+}
+.nav .logo { font-weight: 500; font-size: 15px; }
+.nav-links { display: flex; gap: 28px; font-size: 15px; }
+.nav-links a { color: var(--label); transition: color 0.2s; }
+.nav-links a:hover,
+.nav-links a.active { color: var(--ink); }
+
+/* ---------- Small reusable pieces ---------- */
+.label { font-size: 14px; color: var(--label); }
+.chip {
+  display: inline-block;
+  background: var(--chip);
+  color: var(--body);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.text-link {
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, opacity 0.2s;
+}
+.text-link:hover { border-color: var(--ink); }
+
+/* ---------- About page ---------- */
+.about {
+  max-width: 1100px;
+  margin: 64px auto 80px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 96px;
+}
+.about-text { width: 560px; display: flex; flex-direction: column; gap: 24px; }
+.about-text h1 { font-size: 24px; font-weight: 400; line-height: 1.35; }
+.about-text p { color: var(--body); }
+.about-text .block { display: flex; flex-direction: column; gap: 10px; }
+.about-photo { width: 440px; border-radius: 6px; }
+
+/* ---------- Work page ---------- */
+.work { max-width: var(--content); margin: 96px auto 80px; padding: 0 20px; }
+.work .label { margin-bottom: 40px; display: block; }
+.tile { display: block; }
+.tile-img { overflow: hidden; border-radius: 6px; }
+.tile-img img { transition: transform 0.4s ease, opacity 0.4s; }
+.tile:hover .tile-img img { transform: scale(1.02); opacity: 0.9; }
+.tile-row {
+  display: flex; justify-content: space-between;
+  margin-top: 14px; font-size: 17px; font-weight: 500;
+}
+.tile-row span:last-child { color: var(--label); font-weight: 400; font-size: 15px; }
+.tile p { color: var(--body); font-size: 15px; }
+
+/* ---------- Case study layout: sticky sidebar + content ---------- */
+.case {
+  display: flex;
+  gap: 64px;
+  padding: 96px 40px 120px;
+  max-width: 1440px;
+  margin: 0 auto;  /* center the page on very wide screens */
+}
+.sidebar {
+  position: sticky;
+  top: 96px;
+  align-self: flex-start;   /* needed so sticky works in flex */
+  width: 200px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+.sidebar a { color: var(--label); transition: color 0.2s, transform 0.2s; }
+.sidebar a:hover { color: var(--ink); transform: translateX(3px); }
+.sidebar a.active { color: var(--ink); font-weight: 500; }  /* set by main.js */
+.sidebar .gap { height: 22px; }
+
+.content { width: var(--content); max-width: 100%; }
+.content section { margin-bottom: 112px; scroll-margin-top: 80px; }
+
+.content h1 { font-size: 32px; font-weight: 400; line-height: 1.25; margin-bottom: 28px; }
+.content h2 { font-size: 24px; font-weight: 400; line-height: 1.35; margin: 10px 0 14px; }
+.content h3 { font-size: 18px; font-weight: 500; margin: 40px 0 8px; }
+.content p { color: var(--body); max-width: 760px; margin-bottom: 14px; }
+.content ul { color: var(--body); max-width: 760px; padding-left: 20px; margin-bottom: 14px; }
+.content li { margin-bottom: 8px; }
+.intro { font-size: 17px; }
+
+/* project info row */
+.meta { /* #change neat grid instead of chips */
+  display: grid; grid-template-columns: repeat(12, 1fr);
+  gap: 24px 32px; margin: 32px 0 40px;
+  padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.meta div { display: flex; flex-direction: column; gap: 6px; font-size: 15px; line-height: 1.45; }
+.meta .label { font-size: 13px; }
+.meta div { grid-column: span 3; }               /* #change 4 items in row 1 */
+.meta div:nth-child(n+5) { grid-column: span 4; } /* #change 3 items in row 2 */
+
+/* figures (images) */
+figure { margin: 32px 0; }
+figure img {
+  width: 100%;
+  background: #efefed;   /* #change gray panel so white images stand out */
+  padding: 28px;         /* #change */
+  border-radius: 8px;
+  cursor: zoom-in;
+  transition: transform 0.3s ease, opacity 0.3s;
+}
+figure img:hover { opacity: 0.88; transform: scale(1.01); }
+figcaption { font-size: 13px; color: var(--label); margin-top: 10px; }
+
+/* design process cards */
+.phases { display: flex; align-items: stretch; margin-top: 14px; }
+.phase {
+  flex: 1;
+  display: flex; flex-direction: column; gap: 8px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s;
+}
+.phase:hover { transform: translateY(-4px); box-shadow: 0 6px 18px rgba(0,0,0,0.06); }
+.phase .num { font-size: 13px; color: var(--label); }
+.phase strong { font-size: 17px; font-weight: 500; }
+.phase p { font-size: 14px; margin: 0; flex: 1; }
+.phase .go { font-size: 13px; }
+.arrow { display: flex; align-items: center; justify-content: center; width: 26px; color: var(--label); }
+
+/* number cards in Research */
+.cards { display: flex; gap: 16px; margin: 24px 0; }
+.card {
+  flex: 1;
+  background: var(--chip);
+  border-radius: 6px;
+  padding: 20px;
+}
+.card.outline { background: none; border: 1px solid var(--line); padding: 16px; }
+.card .big { font-size: 32px; line-height: 1.2; }
+.card.outline .big { font-size: 24px; }
+.card strong { display: block; font-weight: 500; margin-top: 6px; }
+.card span { font-size: 14px; color: var(--body); }
+
+.footer { border-top: 1px solid var(--line); padding-top: 16px; font-size: 14px; }
+
+/* ---------- Fade-in when a section scrolls into view ---------- */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ---------- Lightbox (big image on the same page) ---------- */
+/* #change whole block: the big image can now be zoomed and dragged */
+.lightbox {
+  position: fixed; inset: 0;
+  background: #fcfcfc; /* #change solid so the page behind does not show */
+  display: none;
+  flex-direction: column;
+  z-index: 100;
+}
+.lightbox.open { display: flex; }
+.lb-stage {
+  flex: 1;
+  overflow: auto;
+  display: flex;
+  padding: 56px 40px 16px;
+  cursor: zoom-in;
+}
+.lb-stage img { margin: auto; max-width: none; border-radius: 6px; user-select: none; -webkit-user-drag: none; }
+.lb-stage.zoomed { cursor: grab; }
+.lb-stage.dragging { cursor: grabbing; }
+.lb-bar {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 12px 20px 20px;
+  font-size: 14px; color: var(--label);
+}
+.lb-bar button {
+  width: 34px; height: 34px;
+  border: 1px solid var(--line); border-radius: 6px;
+  background: #fff; color: var(--ink);
+  font-size: 18px; cursor: pointer;
+  transition: background 0.2s;
+}
+.lb-bar button:hover { background: var(--chip); }
+.lb-bar .lb-hint { margin-left: 8px; }
+.lb-close {
+  position: absolute; top: 14px; right: 24px;
+  background: none; border: none;
+  font-size: 30px; color: var(--ink);
+  cursor: pointer; z-index: 2;
+}
+
+/* ---------- Small screens (phones) ---------- */
+@media (max-width: 900px) {
+  .meta { grid-template-columns: 1fr 1fr; } .meta div, .meta div:nth-child(n+5) { grid-column: auto; } /* #change */
+  figure img { padding: 14px; } /* #change */
+  .lb-hint { display: none; }   /* #change */
+  .about { flex-direction: column-reverse; gap: 40px; margin-top: 24px; }
+  .about-text, .about-photo { width: 100%; }
+  .case { padding: 40px 20px 80px; }
+  .sidebar { display: none; }
+  .phases, .cards { flex-direction: column; gap: 12px; }
+  .arrow { display: none; }
+  .nav { padding: 20px; }
+}
+
+/* People who turn off animations in their system settings */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* #change bold for key words in text */
+.content p strong, .content li strong { font-weight: 600; color: var(--ink); }
+
+/* #change keep the About page on one screen on smaller laptops */
+@media (min-width: 901px) and (max-height: 820px) {
+  .about { margin: 24px auto 24px; }
+  .about-text { gap: 16px; }
+  .about-text h1 { font-size: 22px; }
+  .about-photo { width: 360px; }
+  .nav { padding: 22px 40px; }
+}
